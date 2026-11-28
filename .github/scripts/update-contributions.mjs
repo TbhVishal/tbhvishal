@@ -212,11 +212,11 @@ function generateMarkdown(nodes) {
     out += `          <th align="center" width="14%" nowrap>Status</th>\n`;
     out += `        </tr>\n`;
     out += `      </thead>\n`;
-    if (activeRepos.length > 0) {
-      out += renderRepoRows(activeRepos, "OPEN");
-    }
     if (hiddenMerged.length > 0) {
       out += renderRepoRows(hiddenMerged, "MERGED");
+    }
+    if (activeRepos.length > 0) {
+      out += renderRepoRows(activeRepos, "OPEN");
     }
     out += `    </table>\n`;
     out += `  </details>\n`;
