@@ -153,7 +153,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/remotion-dev.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;77.8k</sub>
+          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;77.9k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/remotion-dev/remotion/pull/13577">`@remotion/shapes`: clamp makeCallout corner radius to adjacent edge lengths (#13577)</a>
@@ -283,6 +283,20 @@
     <tbody>
       <tr>
         <td align="left" width="34%">
+          <img src="https://github.com/Lumiwealth.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
+          &nbsp;<b><a href="https://github.com/Lumiwealth/lumibot">Lumiwealth/&#8203;lumibot</a></b>&nbsp;<sub>⭐&nbsp;2.3k</sub>
+        </td>
+        <td align="left" width="52%">
+          <a href="https://github.com/Lumiwealth/lumibot/pull/1279">fix(backtest): check polars DataFrame with isinstance (#1267) (#1279)</a>
+        </td>
+        <td align="center" width="14%" nowrap>
+          <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="Merged" />
+        </td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td align="left" width="34%">
           <img src="https://github.com/nagcas.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
           &nbsp;<b><a href="https://github.com/nagcas/TerraQuakeApi">nagcas/&#8203;TerraQuakeApi</a></b>&nbsp;<sub>⭐&nbsp;34</sub>
         </td>
@@ -298,7 +312,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/heygen-com.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;96.2k</sub>
+          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;96.3k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/heygen-com/hyperframes/pull/8708">feat(cli): support visibleDuring assertion in motion spec (#8708)</a>
@@ -358,20 +372,6 @@
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/unjs/ofetch/pull/653">fix(utils): correctly join path when baseURL contains query string (#653)</a>
-        </td>
-        <td align="center" width="14%" nowrap>
-          <img src="https://img.shields.io/badge/Open_PR-238636?style=flat-square&logo=github&logoColor=white" alt="Open PR" />
-        </td>
-      </tr>
-    </tbody>
-    <tbody>
-      <tr>
-        <td align="left" width="34%">
-          <img src="https://github.com/Lumiwealth.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/Lumiwealth/lumibot">Lumiwealth/&#8203;lumibot</a></b>&nbsp;<sub>⭐&nbsp;2.3k</sub>
-        </td>
-        <td align="left" width="52%">
-          <a href="https://github.com/Lumiwealth/lumibot/pull/1279">fix(backtest): check polars DataFrame with isinstance (#1267) (#1279)</a>
         </td>
         <td align="center" width="14%" nowrap>
           <img src="https://img.shields.io/badge/Open_PR-238636?style=flat-square&logo=github&logoColor=white" alt="Open PR" />
