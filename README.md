@@ -153,7 +153,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/remotion-dev.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;78.0k</sub>
+          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;78.1k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/remotion-dev/remotion/pull/13577">`@remotion/shapes`: clamp makeCallout corner radius to adjacent edge lengths (#13577)</a>
