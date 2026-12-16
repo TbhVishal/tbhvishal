@@ -153,7 +153,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/remotion-dev.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;79.6k</sub>
+          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;79.7k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/remotion-dev/remotion/pull/13577">`@remotion/shapes`: clamp makeCallout corner radius to adjacent edge lengths (#13577)</a>
@@ -180,8 +180,22 @@
     <tbody>
       <tr>
         <td align="left" width="34%">
+          <img src="https://github.com/slidevjs.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
+          &nbsp;<b><a href="https://github.com/slidevjs/slidev">slidevjs/&#8203;slidev</a></b>&nbsp;<sub>⭐&nbsp;49.9k</sub>
+        </td>
+        <td align="left" width="52%">
+          <a href="https://github.com/slidevjs/slidev/pull/2982">fix(parser): start a new stack for subsequent nested src imports (#2982)</a>
+        </td>
+        <td align="center" width="14%" nowrap>
+          <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="Merged" />
+        </td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td align="left" width="34%">
           <img src="https://github.com/meta.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/meta/astryx">meta/&#8203;astryx</a></b>&nbsp;<sub>⭐&nbsp;36.3k</sub>
+          &nbsp;<b><a href="https://github.com/meta/astryx">meta/&#8203;astryx</a></b>&nbsp;<sub>⭐&nbsp;36.4k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/meta/astryx/pull/12173">perf(core): merge props in a single pass (#12173)</a><br/><a href="https://github.com/meta/astryx/pull/12088">perf(core): skip the kebab-case regex for lowercase theme prop names (#12088)</a>
@@ -247,6 +261,25 @@
         </td>
       </tr>
     </tbody>
+  </table>
+</div>
+
+<div align="center">
+  <details>
+    <summary>
+      <b>
+        Click to expand in-review & remaining contributions (8 repositories)
+      </b>
+    </summary>
+    <br/>
+    <table width="100%">
+      <thead>
+        <tr>
+          <th align="left" width="34%">Project</th>
+          <th align="left" width="52%">Pull Request</th>
+          <th align="center" width="14%" nowrap>Status</th>
+        </tr>
+      </thead>
     <tbody>
       <tr>
         <td align="left" width="34%">
@@ -261,25 +294,6 @@
         </td>
       </tr>
     </tbody>
-  </table>
-</div>
-
-<div align="center">
-  <details>
-    <summary>
-      <b>
-        Click to expand in-review & remaining contributions (7 repositories)
-      </b>
-    </summary>
-    <br/>
-    <table width="100%">
-      <thead>
-        <tr>
-          <th align="left" width="34%">Project</th>
-          <th align="left" width="52%">Pull Request</th>
-          <th align="center" width="14%" nowrap>Status</th>
-        </tr>
-      </thead>
     <tbody>
       <tr>
         <td align="left" width="34%">
@@ -312,7 +326,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/heygen-com.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;105.3k</sub>
+          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;107.0k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/heygen-com/hyperframes/pull/9550">fix(studio-server): make proxy cache removals async (#9550)</a><br/><a href="https://github.com/heygen-com/hyperframes/pull/8708">feat(cli): support visibleDuring assertion in motion spec (#8708)</a>
