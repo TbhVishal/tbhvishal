@@ -153,7 +153,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/remotion-dev.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;80.0k</sub>
+          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;80.1k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/remotion-dev/remotion/pull/13577">`@remotion/shapes`: clamp makeCallout corner radius to adjacent edge lengths (#13577)</a>
@@ -385,7 +385,7 @@
           &nbsp;<b><a href="https://github.com/toss/es-toolkit">toss/&#8203;es-toolkit</a></b>&nbsp;<sub>⭐&nbsp;11.4k</sub>
         </td>
         <td align="left" width="52%">
-          <a href="https://github.com/toss/es-toolkit/pull/2271">fix[percentile]: avoid floating-point rounding when computing rank (#2271)</a><br/><a href="https://github.com/toss/es-toolkit/pull/2222">fix(countBy): prevent prototype property collisions when counting (#2222)</a>
+          <a href="https://github.com/toss/es-toolkit/pull/2222">fix(countBy): prevent prototype property collisions when counting (#2222)</a>
         </td>
         <td align="center" width="14%" nowrap>
           <img src="https://img.shields.io/badge/Open_PR-238636?style=flat-square&logo=github&logoColor=white" alt="Open PR" />
