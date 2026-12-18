@@ -326,7 +326,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/heygen-com.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;109.6k</sub>
+          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;109.7k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/heygen-com/hyperframes/pull/9550">fix(studio-server): make proxy cache removals async (#9550)</a><br/><a href="https://github.com/heygen-com/hyperframes/pull/8708">feat(cli): support visibleDuring assertion in motion spec (#8708)</a>
