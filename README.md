@@ -153,7 +153,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/remotion-dev.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;80.2k</sub>
+          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;80.3k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/remotion-dev/remotion/pull/13577">`@remotion/shapes`: clamp makeCallout corner radius to adjacent edge lengths (#13577)</a>
@@ -167,7 +167,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/TanStack.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/TanStack/query">TanStack/&#8203;query</a></b>&nbsp;<sub>⭐&nbsp;50.8k</sub>
+          &nbsp;<b><a href="https://github.com/TanStack/query">TanStack/&#8203;query</a></b>&nbsp;<sub>⭐&nbsp;50.7k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/TanStack/query/pull/12651">fix(query-core): prevent array matching plain object in partialMatchKey (#12651)</a>
