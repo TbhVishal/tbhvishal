@@ -167,7 +167,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/TanStack.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/TanStack/query">TanStack/&#8203;query</a></b>&nbsp;<sub>⭐&nbsp;50.7k</sub>
+          &nbsp;<b><a href="https://github.com/TanStack/query">TanStack/&#8203;query</a></b>&nbsp;<sub>⭐&nbsp;50.8k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/TanStack/query/pull/12651">fix(query-core): prevent array matching plain object in partialMatchKey (#12651)</a>
@@ -326,7 +326,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/heygen-com.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;110.2k</sub>
+          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;110.4k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/heygen-com/hyperframes/pull/9550">fix(studio-server): make proxy cache removals async (#9550)</a><br/><a href="https://github.com/heygen-com/hyperframes/pull/8708">feat(cli): support visibleDuring assertion in motion spec (#8708)</a>
@@ -340,7 +340,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/meta.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/meta/docusaurus">meta/&#8203;docusaurus</a></b>&nbsp;<sub>⭐&nbsp;66.9k</sub>
+          &nbsp;<b><a href="https://github.com/meta/docusaurus">meta/&#8203;docusaurus</a></b>&nbsp;<sub>⭐&nbsp;67.0k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/meta/docusaurus/pull/12941">fix(theme-classic): do not hide announcement bar on new id for previously dismissed users (#12941)</a><br/><a href="https://github.com/meta/docusaurus/pull/12939">fix(utils): preserve trailing hash in ATX heading titles (#12939)</a>
@@ -354,7 +354,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/calcom.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/calcom/cal.diy">calcom/&#8203;cal.diy</a></b>&nbsp;<sub>⭐&nbsp;50.9k</sub>
+          &nbsp;<b><a href="https://github.com/calcom/cal.diy">calcom/&#8203;cal.diy</a></b>&nbsp;<sub>⭐&nbsp;51.0k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/calcom/cal.diy/pull/30554">fix(pipedrive): format activity due_time in UTC instead of server local time (#30541) (#30554)</a>
