@@ -268,7 +268,7 @@
   <details>
     <summary>
       <b>
-        Click to expand in-review & remaining contributions (8 repositories)
+        Click to expand in-review & remaining contributions (9 repositories)
       </b>
     </summary>
     <br/>
@@ -288,6 +288,20 @@
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/lingdojo/kana-dojo/pull/33775">content: add new japanese false friend (#33775)</a>
+        </td>
+        <td align="center" width="14%" nowrap>
+          <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="Merged" />
+        </td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td align="left" width="34%">
+          <img src="https://github.com/lklynet.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
+          &nbsp;<b><a href="https://github.com/lklynet/aurral">lklynet/&#8203;aurral</a></b>&nbsp;<sub>⭐&nbsp;2.9k</sub>
+        </td>
+        <td align="left" width="52%">
+          <a href="https://github.com/lklynet/aurral/pull/3106">fix: attach tag when adding a torrent already in qBittorrent (#3106)</a>
         </td>
         <td align="center" width="14%" nowrap>
           <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="Merged" />
