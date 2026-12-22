@@ -153,7 +153,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/remotion-dev.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;80.8k</sub>
+          &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;80.9k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/remotion-dev/remotion/pull/13577">`@remotion/shapes`: clamp makeCallout corner radius to adjacent edge lengths (#13577)</a>
@@ -268,7 +268,7 @@
   <details>
     <summary>
       <b>
-        Click to expand in-review & remaining contributions (9 repositories)
+        Click to expand in-review & remaining contributions (8 repositories)
       </b>
     </summary>
     <br/>
@@ -340,7 +340,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/heygen-com.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;111.6k</sub>
+          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;111.8k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/heygen-com/hyperframes/pull/9550">fix(studio-server): make proxy cache removals async (#9550)</a><br/><a href="https://github.com/heygen-com/hyperframes/pull/8708">feat(cli): support visibleDuring assertion in motion spec (#8708)</a>
@@ -372,20 +372,6 @@
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/calcom/cal.diy/pull/30554">fix(pipedrive): format activity due_time in UTC instead of server local time (#30541) (#30554)</a>
-        </td>
-        <td align="center" width="14%" nowrap>
-          <img src="https://img.shields.io/badge/Open_PR-238636?style=flat-square&logo=github&logoColor=white" alt="Open PR" />
-        </td>
-      </tr>
-    </tbody>
-    <tbody>
-      <tr>
-        <td align="left" width="34%">
-          <img src="https://github.com/toss.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/toss/es-toolkit">toss/&#8203;es-toolkit</a></b>&nbsp;<sub>⭐&nbsp;11.4k</sub>
-        </td>
-        <td align="left" width="52%">
-          <a href="https://github.com/toss/es-toolkit/pull/2222">fix(countBy): prevent prototype property collisions when counting (#2222)</a>
         </td>
         <td align="center" width="14%" nowrap>
           <img src="https://img.shields.io/badge/Open_PR-238636?style=flat-square&logo=github&logoColor=white" alt="Open PR" />
