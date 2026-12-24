@@ -284,7 +284,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/lingdojo.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/lingdojo/kana-dojo">lingdojo/&#8203;kana-dojo</a></b>&nbsp;<sub>⭐&nbsp;4.1k</sub>
+          &nbsp;<b><a href="https://github.com/lingdojo/kana-dojo">lingdojo/&#8203;kana-dojo</a></b>&nbsp;<sub>⭐&nbsp;4.0k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/lingdojo/kana-dojo/pull/33775">content: add new japanese false friend (#33775)</a>
@@ -340,7 +340,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/heygen-com.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;112.9k</sub>
+          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;113.0k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/heygen-com/hyperframes/pull/9550">fix(studio-server): make proxy cache removals async (#9550)</a><br/><a href="https://github.com/heygen-com/hyperframes/pull/8708">feat(cli): support visibleDuring assertion in motion spec (#8708)</a>
