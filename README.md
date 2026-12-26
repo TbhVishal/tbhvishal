@@ -298,7 +298,7 @@
       <tr>
         <td align="left" width="34%">
           <img src="https://github.com/lklynet.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/lklynet/aurral">lklynet/&#8203;aurral</a></b>&nbsp;<sub>⭐&nbsp;2.9k</sub>
+          &nbsp;<b><a href="https://github.com/lklynet/aurral">lklynet/&#8203;aurral</a></b>&nbsp;<sub>⭐&nbsp;3.0k</sub>
         </td>
         <td align="left" width="52%">
           <a href="https://github.com/lklynet/aurral/pull/3106">fix: attach tag when adding a torrent already in qBittorrent (#3106)</a>
