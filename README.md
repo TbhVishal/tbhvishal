@@ -152,6 +152,20 @@
     <tbody>
       <tr>
         <td align="left" width="34%">
+          <img src="https://github.com/heygen-com.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
+          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;114.7k</sub>
+        </td>
+        <td align="left" width="52%">
+          <a href="https://github.com/heygen-com/hyperframes/pull/8708">feat(cli): support visibleDuring assertion in motion spec (#8708)</a>
+        </td>
+        <td align="center" width="14%" nowrap>
+          <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="Merged" />
+        </td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td align="left" width="34%">
           <img src="https://github.com/remotion-dev.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
           &nbsp;<b><a href="https://github.com/remotion-dev/remotion">remotion-dev/&#8203;remotion</a></b>&nbsp;<sub>⭐&nbsp;81.8k</sub>
         </td>
@@ -247,20 +261,6 @@
         </td>
       </tr>
     </tbody>
-    <tbody>
-      <tr>
-        <td align="left" width="34%">
-          <img src="https://github.com/embedpdf.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/embedpdf/embed-pdf-viewer">embedpdf/&#8203;embed-pdf-viewer</a></b>&nbsp;<sub>⭐&nbsp;4.7k</sub>
-        </td>
-        <td align="left" width="52%">
-          <a href="https://github.com/embedpdf/embed-pdf-viewer/pull/1069">fix(viewer-chrome): format comment timestamps with time and year (#1043) (#1069)</a>
-        </td>
-        <td align="center" width="14%" nowrap>
-          <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="Merged" />
-        </td>
-      </tr>
-    </tbody>
   </table>
 </div>
 
@@ -280,6 +280,20 @@
           <th align="center" width="14%" nowrap>Status</th>
         </tr>
       </thead>
+    <tbody>
+      <tr>
+        <td align="left" width="34%">
+          <img src="https://github.com/embedpdf.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
+          &nbsp;<b><a href="https://github.com/embedpdf/embed-pdf-viewer">embedpdf/&#8203;embed-pdf-viewer</a></b>&nbsp;<sub>⭐&nbsp;4.7k</sub>
+        </td>
+        <td align="left" width="52%">
+          <a href="https://github.com/embedpdf/embed-pdf-viewer/pull/1069">fix(viewer-chrome): format comment timestamps with time and year (#1043) (#1069)</a>
+        </td>
+        <td align="center" width="14%" nowrap>
+          <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="Merged" />
+        </td>
+      </tr>
+    </tbody>
     <tbody>
       <tr>
         <td align="left" width="34%">
@@ -333,20 +347,6 @@
         </td>
         <td align="center" width="14%" nowrap>
           <img src="https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="Merged" />
-        </td>
-      </tr>
-    </tbody>
-    <tbody>
-      <tr>
-        <td align="left" width="34%">
-          <img src="https://github.com/heygen-com.png?size=64" width="28" height="28" align="absmiddle" style="border-radius: 6px;" />
-          &nbsp;<b><a href="https://github.com/heygen-com/hyperframes">heygen-com/&#8203;hyperframes</a></b>&nbsp;<sub>⭐&nbsp;114.6k</sub>
-        </td>
-        <td align="left" width="52%">
-          <a href="https://github.com/heygen-com/hyperframes/pull/8708">feat(cli): support visibleDuring assertion in motion spec (#8708)</a>
-        </td>
-        <td align="center" width="14%" nowrap>
-          <img src="https://img.shields.io/badge/Open_PR-238636?style=flat-square&logo=github&logoColor=white" alt="Open PR" />
         </td>
       </tr>
     </tbody>
